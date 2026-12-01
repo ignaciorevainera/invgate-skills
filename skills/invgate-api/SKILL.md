@@ -16,6 +16,8 @@ https://[instance].cloud.invgate.net/api/v1
 ```
 *(On-premises installations use `https://[your-domain]/api/v1`)*
 
+Verify the exact URL and credential types in `Config > Integraciones > API` on the target instance (see [overview](../invgate-basics/references/portal/overview.md)).
+
 ### Rate Limits
 
 The general API (`/api/v1/`) allows **1,000 requests per minute per instance**. On excess it returns HTTP `429` with a `Retry-After` value. Some endpoints (request create/update/read) have stricter plan-based limits, so batch reads instead of looping.
@@ -61,6 +63,10 @@ The general API (`/api/v1/`) allows **1,000 requests per minute per instance**. 
    Use the returned token in subsequent requests.
 
 ---
+
+## Product Capability Reference
+
+[Integrations and API](../invgate-basics/references/portal/integrations-api.md) — credential types, scopes and instance configuration screen.
 
 ## Canonical Request Patterns
 
@@ -180,6 +186,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/official-kb.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).

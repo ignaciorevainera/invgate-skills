@@ -101,11 +101,13 @@ invgate-skills/
 ├── README.md
 └── skills/
     ├── invgate-basics/       # Operating model + KB index (SM)
+    │   └── references/       # Portal capability docs, by module
     ├── invgate-templates/    # HTML description templates
     ├── invgate-workflows/    # Workflow (.sdw) schema & rules
     │   └── references/       # Full sdw-schema.md specifications
     ├── invgate-catalog/      # Catalog hierarchy & category design
     ├── invgate-asset/        # Asset Management + KB index (AM)
+    │   └── references/       # KB index, operations, API v2, releases, UI observations
     ├── invgate-api/          # REST API endpoints & payload references
     │   └── references/       # Domain markdown reference docs
     ├── invgate-mcp/          # MCP tools reference & precedence rules
@@ -122,6 +124,9 @@ Skills cite the official InvGate Knowledge Base (`support.invgate.com`, Spanish,
 - Service Management and cross-product index: [`skills/invgate-basics/references/kb-index.md`](skills/invgate-basics/references/kb-index.md)
 - Asset Management index: [`skills/invgate-asset/references/kb-index.md`](skills/invgate-asset/references/kb-index.md)
 - Per-skill curated lists: `references/official-kb.md`
+- Service Management portal capability docs (snapshot 2026-11-30): [`skills/invgate-basics/references/portal/`](skills/invgate-basics/references/portal/)
+- Asset Management API v2 catalog (snapshot 2026-11-30): [`skills/invgate-asset/references/api-v2.md`](skills/invgate-asset/references/api-v2.md)
+- Asset Management release log (snapshot 2026-11-30): [`skills/invgate-asset/references/releases.md`](skills/invgate-asset/references/releases.md)
 
 Behavior changes between product versions. Verify against the target instance before applying.
 

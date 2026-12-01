@@ -9,7 +9,7 @@ This guide provides deep technical patterns, parameter behaviors, and operationa
 In InvGate Service Management, every ticket or process is identified internally as a **request** (often mapped to the `/incident` endpoints).
 
 Requests can be:
-- **Standard Tickets**: Categorized as Incidents, Problems, Changes, or Service Requests (`type_id` 1–4).
+- **Standard Tickets**: Categorized as Incident, Service Request, Question, Problem, Change or Major Incident (`type_id` 1–6).
 - **Process / Workflow Requests**: Requests initiated from an automated workflow or process template associated with a category.
 
 ---
@@ -127,7 +127,7 @@ When updating category, priority, or other request properties, setting `"reassig
 - `pretty_id`: Human-readable identifier formatted per instance settings (e.g. `#10423` or `INC-10423`).
 - `status_id`: Current status enum ID.
 - `priority_id`: Current priority enum ID.
-- `type_id`: Type ID (Incident, Problem, Change, Service Request).
+- `type_id`: Type ID (Incident, Service Request, Question, Problem, Change, Major Incident).
 - `source_id`: Source ID where the ticket originated.
 - `created_at`, `solved_at`, `closed_at`, `last_update`: Timestamps (epoch integer or ISO-8601 string based on `date_format`).
 - `closed_reason`: Numerical code explaining why the ticket was closed (see enum table below).
@@ -144,9 +144,11 @@ When updating category, priority, or other request properties, setting `"reassig
 | ID | Name | Description |
 |---|---|---|
 | `1` | Incident | Unplanned interruption or reduction in quality of an IT service. |
-| `2` | Problem | Cause or potential cause of one or more incidents. |
-| `3` | Change | Addition, modification, or removal of anything that could affect IT services. |
-| `4` | Service Request | Formal request from a user for something to be provided (e.g. access, equipment). |
+| `2` | Service Request | Formal request for something to be provided (e.g. access, equipment). |
+| `3` | Question | Consultation or doubt requiring guidance; no associated incident. |
+| `4` | Problem | Cause or potential cause of one or more incidents. |
+| `5` | Change | Addition, modification or removal of anything that could affect IT services. |
+| `6` | Major Incident | High-impact incident on users or critical services. |
 
 ### Priority (`priority_id`)
 
@@ -156,6 +158,7 @@ When updating category, priority, or other request properties, setting `"reassig
 | `2` | Medium |
 | `3` | High |
 | `4` | Urgent |
+| `5` | Critical |
 
 ### Status (`status_id`)
 

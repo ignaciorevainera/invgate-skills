@@ -91,6 +91,10 @@ Before querying via API, optimize the View configuration in the InvGate web cons
 
 For full JSON response schemas, curl examples, and export workflows, consult [`references/reporting-endpoints.md`](references/reporting-endpoints.md). Official articles, including the OLAP migration: [`references/official-kb.md`](references/official-kb.md).
 
+## Product Capability Reference
+
+[Views, dashboards and reports](../invgate-basics/references/portal/views-reports.md) — saved views, column catalog, chart filters and data exports.
+
 ## Citing the Source
 
 When the answer depends on a topic with a **dedicated** KB article, close the response with:
@@ -100,6 +104,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/official-kb.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).

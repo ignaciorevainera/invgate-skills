@@ -65,6 +65,10 @@ Attributes of a creatable category (verify live, see Discovery):
 
 Without MCP, use the REST API: `GET /categories`, `GET /cf.fields.by.category`, `GET /wf.initialfields.by.category` (see `invgate-api`).
 
+## Product Capability Reference
+
+[catalog](../invgate-basics/references/portal/catalog.md) — category tree, assignment, visibility rules, products and bulk edits.
+
 ## Official Documentation
 
 [`references/official-kb.md`](references/official-kb.md) — 16 curated KB articles covering catalog configuration, CSV import, visibility rules, request types and custom fields.
@@ -78,6 +82,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/official-kb.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).

@@ -111,6 +111,8 @@ Draft → (errors?) → Publicar → Asignar categoría → Activo
 | Sin categoría | Published but inactive; nothing triggers it |
 | Activo | Published, error-free and assigned |
 
+The list also shows an independent `Activo` / `Inactivo` assignment flag: a process can be published yet inactive, or blocked by `Revisión pendiente`. Workflow **approval stages** support nine rule types: the five custom-template types plus `Variable del proceso`, `Número de usuarios de una variable del proceso`, `Porcentaje de usuarios de una variable del proceso` and `Primera respuesta de algún usuario de una variable del proceso`. Custom approval templates under `Config > Solicitudes > Aprobaciones` expose only the first five. See [processes](../invgate-basics/references/portal/processes.md).
+
 - Publish from the process list after every change. Editing the draft does not affect running requests.
 - **Historial de versiones** lists published versions only: export as `.sdw` or restore as the active draft. Export is limited to versions published in the last 6 months. Take an `.sdw` backup before a large refactor.
 - Through the API: `PUT /wf.deploy` with `workflow_id` (the `associated_workflow_id` returned by `wf.initialfields.by.category`). Scope: `api.v1.wf.deploy:put`.
@@ -156,6 +158,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/official-kb.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).

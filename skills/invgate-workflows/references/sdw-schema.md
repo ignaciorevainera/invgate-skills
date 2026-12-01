@@ -195,6 +195,8 @@ Each task: `id`, `name`, `description`, `time`, `user`, `helpdeskId`, `dependenc
 | `5` | `{ "number": "1", "group": [helpdeskId] }` N approvals from a group |
 | `6` | `{ "userVariable": "<variableId>.<stepId>.<fieldId>" }` approver chosen in a prior step |
 
+The UI exposes nine approval rules, including percentage, first-response, manager and process-variable variants. This schema only maps the fixed-user, group-count and user-variable shapes above; confirm any other rule against its exported `.sdw` before editing.
+
 * `expiration`: `enabled`, `working_hours`, `time` (`value`, `unit`), `action`.
 * `variable` stores the approval result.
 * The three `next_*` keys hold target node ids and must match `chart.targetConnections`.

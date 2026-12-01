@@ -74,6 +74,8 @@ When an InvGate MCP server is available, use `invgate-mcp` (`get_category_creati
 
 ## Official Documentation
 
+See [customizations](../invgate-basics/references/portal/customizations.md) for the template property model and a generic HTML skeleton.
+
 [`references/official-kb.md`](references/official-kb.md) — template configuration, category binding and multilingual behavior.
 
 ## Citing the Source
@@ -85,6 +87,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/official-kb.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).
