@@ -121,6 +121,10 @@ Pick the smallest layer that solves the need. Each layer depends on the previous
 - Conversational categories can force the agent interaction before a request is created.
 - Manual migration is possible until **January 2027**; after that the new portal is applied automatically.
 
+## Product Walkthrough References
+
+The [references/portal/](references/portal/) set records the Service Management configuration surface by module: overview, catalog, helpdesks, users/roles, approvals, customizations, automations, SLA/OLA, processes, requests, knowledge/email/portal, views/reports, integrations/API. It describes capabilities and option shapes, not one tenant; enabled options, labels and IDs vary per instance.
+
 ## Asset Management Structure
 
 ```text
@@ -170,6 +174,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/kb-index.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).
