@@ -1,6 +1,6 @@
 ---
 name: invgate-asset
-description: Use when working with InvGate Asset Management: inventory and asset lifecycle, discovery sources, agent and proxy, software deployment, contracts and purchasing, CMDB business applications, asset automations, dashboards or the Asset Management API.
+description: "Use when working with InvGate Asset Management: inventory and asset lifecycle, discovery sources, agent and proxy, software deployment, contracts and purchasing, CMDB business applications, asset automations, dashboards or the Asset Management API."
 ---
 
 # InvGate Asset Management
