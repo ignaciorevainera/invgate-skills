@@ -2,6 +2,10 @@
 
 Custom approval templates live at `Config > Solicitudes > Aprobaciones`. A template is a combination of independent choices.
 
+## Global settings
+
+The same screen carries instance-wide switches for all three families: **Confirmaciones de solución** (enabled, categories exempted from confirmation, expiry and reminder), **Aprobaciones espontáneas** (enabled, SLA/OLA pause, who may cancel besides administrators, approvers as followers, expiry, reminder interval/count, optional or required message on accept and reject), and **Aprobaciones personalizadas** (templates enabled, who may cancel, reminder interval/count). Templates can inherit or override the cancellation rule.
+
 ## Approver rule
 
 | Rule | Meaning |

@@ -2,7 +2,7 @@
 
 Automations live at `Config > Solicitudes > Automatizaciones` (`/admin_requests/triggers/list`). An automation is a named rule: one or more events, condition groups and ordered actions. The global option `Modo de ejecución de acciones automáticas` chooses between `La primera que cumpla las condiciones` and `Todas las que cumplan las condiciones`.
 
-Lists can be exported. Individual forms are at `/admin_requests/triggers/new` and `/admin_requests/triggers/new/id/<id>`.
+Lists can be exported and the screen also manages `Solicitudes programadas`. QA shows execution mode `Todas las que cumplan las condiciones`. Individual forms are at `/admin_requests/triggers/new` and `/admin_requests/triggers/new/id/<id>`.
 
 ## Events
 

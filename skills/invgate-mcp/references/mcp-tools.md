@@ -29,7 +29,7 @@ Verified against a QA instance. Structure applies to any instance; IDs and names
 - **Types:** 1 incident, 2 request, 3 question, 4 problem, 5 change_request, 6 major_incident
 - **Priorities:** 1 low, 2 medium, 3 high, 4 urgent, 5 critical
 - **Statuses:** 1 incoming, 2 open, 3 pending, 4 awaiting, 5 solved, 6 closed, 7 rejected, 8 cancelled
-- **Sources:** 1 email, 2 web, 3 phone_call, 4 in_person, 5 im, 6 scheduled, 7 imported, 8 api, 9 msteams, 10 whatsapp, 11 workflow, 12 in_app_chat, 13 app_mobile, 14 mcp, 15 slack, 16 igam
+- **Sources:** 1 email, 2 web, 3 phone_call, 4 in_person, 5 im, 6 scheduled, 7 imported, 8 api, 9 msteams, 10 whatsapp, 11 workflow, 12 in_app_chat, 13 app_mobile, 14 mcp, 15 slack, 16 igam (default QA set only; resolve live with `get_enums` — do not hardcode)
 
 ## Entity Shapes
 

@@ -3,6 +3,7 @@
   "description": "A collection of AI agent skills for InvGate Service Management and Asset Management: fundamentals, templates, workflows, catalog, API, and reporting.",
   "version": "0.2.0",
   "skills": [
+    "skills/invgate",
     "skills/invgate-basics",
     "skills/invgate-templates",
     "skills/invgate-workflows",

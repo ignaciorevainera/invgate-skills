@@ -27,7 +27,7 @@ Creates a new ticket or triggers a process.
 | `title` | `STRING` | Yes | Request subject / title. |
 | `description` | `STRING` | Conditional | Request details / body. **Optional** when creating process requests. |
 | `priority_id` | `INTEGER` | No | Priority level (1–4). If omitted, falls back to category default. |
-| `source_id` | `INTEGER` | No | Request origin source ID (see Enum Reference below). Default is usually 5 (API) or 1. |
+| `source_id` | `INTEGER` | No | Request origin source ID. Read-only system enum; resolve the ID on the target instance (see §5). |
 | `assigned_id` | `INTEGER` | No | Specific agent user ID assigned to the request. |
 | `assigned_group_id` | `INTEGER` | No | Help desk group ID assigned to handle the request. |
 | `date_ocurred` | `INTEGER` | No | Epoch timestamp when the issue actually occurred. |
@@ -175,20 +175,14 @@ When updating category, priority, or other request properties, setting `"reassig
 
 ### Source (`source_id`)
 
-| ID | Name / Channel | Description |
-|---|---|---|
-| `1` | Web / Self-Service | Created by end-user via customer portal |
-| `2` | Email | Generated from incoming support email |
-| `3` | Phone | Registered manually by agent receiving a phone call |
-| `4` | Chat | Created via live chat integration |
-| `5` | API | External integration via REST API |
-| `6` | Agent Web Portal | Created directly by an agent in the Service Desk console |
-| `7` | Automated Trigger | Created by monitoring/alerting systems |
-| `8` | Mobile App | Created from InvGate Mobile app |
-| `9` | Virtual Agent / Bot | Created through chatbot or AI conversational assistant |
-| `10` | Import / Migration | Bulk import or data migration tool |
+`source` is a **system-defined, read-only enum**. There is no configuration screen, write endpoint, or way to add or rename sources. The only write is choosing which source is recorded on `POST /incident` (or `PUT /incident`) via `source_id`; use **Origen** as a filter in automations (event `Nueva solicitud`, condition `Origen = ...`), saved views and reports.
 
-> **Note:** Additional source IDs (up to 16) may be configured in modern InvGate versions. Use the MCP `get_enums` tool or `GET /sources` to inspect instance-specific source definitions.
+Resolve IDs on the target instance — **never hardcode them**:
+
+- REST: `GET /incident.attributes.source` (or `?id=<ID>`)
+- MCP: `get_enums` → `sources` as `{id, name}`
+
+The QA instance in `invgate-mcp` lists 1 email, 2 web, 3 phone_call, 4 in_person, 5 im, 6 scheduled, 7 imported, 8 api, 9 msteams, 10 whatsapp, 11 workflow, 12 in_app_chat, 13 app_mobile, 14 mcp, 15 slack, 16 igam. Older REST docs show a conflicting 1–10 map; instance data wins over either list.
 
 ### Closed Reason (`closed_reason`)
 

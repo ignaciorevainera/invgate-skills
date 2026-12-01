@@ -35,6 +35,10 @@ Actions are organized in **groups by execution percentage**: each group has a pe
 - Once a rule reaches its target it is not re-evaluated; a later change does not restart it unless re-evaluation is explicitly enabled.
 - Re-evaluation and carry-time are separate switches. Decide both before splitting a target into stages.
 
+## Global options
+
+The SLA & OLA screen holds two global switches: **Pausado de SLA** (request states that pause the SLA; QA shows `Ninguno`) and **Notificación de zona de riesgo de SLA** (warns while a resolution SLA is at risk). Individual rules add their own pause settings on top.
+
 ## OLA
 
 OLA rules live at `/admin_requests/ola/list` and are created at `/admin_requests/ola/new`. An OLA measures an internal commitment and requires at least one helpdesk.

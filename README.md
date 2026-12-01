@@ -16,6 +16,7 @@ InvGate solutions are not one-size-fits-all:
 
 | Skill | Description | Scope |
 |---|---|---|
+| [`invgate`](skills/invgate/SKILL.md) | Entry-point router: picks the right InvGate skill when the user does not name one, including mixed-domain requests. | Router |
 | [`invgate-basics`](skills/invgate-basics/SKILL.md) | Operating model for both products: helpdesk hierarchy, request states, SLA/OLA, configuration layers, where each setting lives. | Fundamentals |
 | [`invgate-templates`](skills/invgate-templates/SKILL.md) | Generate HTML customization templates for InvGate tickets with strict tag guidelines (`<p>`, `#3498db` titles, helper notes). | UI / Forms |
 | [`invgate-workflows`](skills/invgate-workflows/SKILL.md) | Inspect, edit, design, and convert InvGate `.sdw` workflows (JSON schema, approvals, sub-processes, formulas, native actions). | Automation / SDW |
@@ -100,6 +101,7 @@ invgate-skills/
 ├── package.json              # npm package definition
 ├── README.md
 └── skills/
+    ├── invgate/              # Router: ambiguous requests → the right skills
     ├── invgate-basics/       # Operating model + KB index (SM)
     │   └── references/       # Portal capability docs, by module
     ├── invgate-templates/    # HTML description templates
