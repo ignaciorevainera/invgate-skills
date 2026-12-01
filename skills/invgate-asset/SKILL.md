@@ -67,7 +67,7 @@ Manual  → one asset at a time
 
 - The **agent** reports hardware, software, usage and security data. It needs direct access to the instance or to an **InvGate proxy**.
 - **Discovery** scans IP ranges with ICMP, TCP port scanning, DNS reverse lookup, mDNS and ARP. A discovered device is not an asset until it is inventoried/converted.
-- **Discovery sources** pull from external systems: Active Directory (requires proxy 2.0+), Microsoft Intune/Entra, AWS, Azure, Google Workspace, Google Cloud, VMware, Hyper-V, JAMF, Workspace ONE, SOTI, Kubernetes, Apple Business/School Manager, Nmap, InvGate Discovery. Availability depends on version and plan.
+- **Discovery sources** pull from external systems: Active Directory (requires proxy 2.0+), Microsoft Intune/Entra, AWS, Azure, Google Workspace, Google Cloud, VMware, Hyper-V, JAMF, Workspace ONE (Omnissa), SOTI, Kubernetes, Apple Business/School Manager, Nmap, InvGate Discovery. Availability depends on version and plan.
 - `Proxy ARP` covers devices that do not answer directly; discovery logs record each scan and its outcome.
 - Deploy the agent from `Config > Red > Despliegue del agente` (manual, GPO, Intune, SCCM or another deployment tool).
 
@@ -142,11 +142,13 @@ A deployment is a **plan** that runs one or more **packages** on assets with the
 
 ## API and MCP
 
-- REST API v2, JSON:API format, OAuth 2.0 client credentials. Documentation is served by the instance at `/public-api/swagger/v2/` (link under Settings > Integrations > API).
-- General limit: **1,000 requests per minute**. Specific endpoints (`Assets-lite`, custom field values, `Health`) have plan-based limits.
-- Credentials can be marked **read-only** (GET only). Without that flag they can POST and PATCH.
+- REST API **v2** at `/public-api/v2`, OAuth 2.0 client credentials, scopes `read`/`write`. Documentation is served by the instance at `/public-api/swagger/v2/` (link under Settings > Integrations > API).
+- Response envelopes vary by family: DRF `{count, next, previous, results}`, cursor lists without `count`, plain arrays, and **JSON:API** for `computers`/`servers`. Full matrix in [references/api-v2.md](references/api-v2.md). Errors use `{errors:[{detail, source:{pointer}, status}]}`.
+- v2 has no CRUD/listing for locations, asset statuses, business applications or activity; business-application relationships are documented separately. Resolve those IDs through **v1** (`/public-api`) or the UI before creating or filtering assets.
+- General limit: **1,000 requests per minute**. Specific endpoints (`assets-lite`, custom field values, `health`) have plan-based limits.
+- Credentials can be marked **read-only** (GET only). Without that flag they can POST, PUT, PATCH and DELETE.
 - Official **MCP server (Beta)** is read-only for Asset Management: `/mcp/v1`, Streamable HTTP, token prefix `ammcp_`. See `invgate-mcp`.
-- Integrations with Service Management, Jira, ServiceNow, Zendesk, Lansweeper, M365 and CDW consume this API; prefer native connectors over custom scripts.
+- Documented CDW webhooks consume this API; treat other named integrations as unverified until the instance or vendor docs confirm them. Prefer native connectors over custom scripts.
 
 ## Guardrails
 
@@ -158,9 +160,14 @@ A deployment is a **plan** that runs one or more **packages** on assets with the
 
 ## Documentation
 
+UI capability map by module (observed structure, no instance data): [references/ui-capabilities.md](references/ui-capabilities.md).
+
 Official index of 211 Asset Management articles: [references/kb-index.md](references/kb-index.md).
 Curated reading order: [references/reading-path.md](references/reading-path.md).
 Operations: agent, proxy, discovery sources, financial model, deployment, exports: [references/operations.md](references/operations.md).
+API v2 catalog with parameters, payloads, response shapes and the v1 fallback: [references/api-v2.md](references/api-v2.md).
+Release history, core 3.x index and API/MCP timeline: [references/releases.md](references/releases.md).
+UI configuration map: routes, config surfaces and discovery catalog: [references/ui-configuration-map.md](references/ui-configuration-map.md).
 Platform-wide model and terminology: `invgate-basics`.
 
 ## Citing the Source
@@ -172,6 +179,6 @@ Más información:
 
 - Up to **3** citations, one per distinct topic covered in the answer.
 - Only dedicated articles. No article, no citation; never infer an ID.
-- Prefer links from `references/official-kb.md`, then `kb-index.md`.
+- Prefer links from `references/kb-index.md`.
 - Omit when the answer comes from live instance data or is a design recommendation.
 - Use the label in the user's language (`Más información` / `Further reading`).
