@@ -33,7 +33,7 @@ Sub-pages are anchors on one route; lists load through module endpoints:
 | Solicitudes > Automatizaciones | `admin_requests#admin_requests_triggers` | `/admin_requests/triggers/list` |
 | Solicitudes > SLA | `admin_requests#admin_requests_sla` | `/admin_requests/sla/list/service_id/<service_id>` |
 | Solicitudes > OLA | `admin_requests#admin_requests_ola` | `/admin_requests/ola/list` |
-| Solicitudes > Procesos | `admin_requests#admin_requests_workflows` | `/admin_workflows/manage` |
+| Procesos | `admin_workflows#admin_workflows_processes` | `/admin_workflows/manage` |
 | Catálogo > Productos | `admin_catalog#admin_catalog_items` | — |
 | Integraciones | `admin_integrations#admin_integrations_assets`, `..._api`, `..._global_credentials` | — |
 

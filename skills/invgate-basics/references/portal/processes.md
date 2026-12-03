@@ -1,6 +1,6 @@
 # Processes and workflows
 
-Processes live at `Config > Solicitudes > Procesos`. A process is a graph of stages attached to catalog categories. The list also exposes shared fields, reusable blocks and integration blocks.
+Processes live at `Config > Procesos` (`/admin_workflows`), now a top-level CONFIG section rather than part of `Solicitudes`. A process is a graph of stages attached to catalog categories. The page has four tabs: `Procesos` (`#admin_workflows_processes`), `Campos compartidos` (`#admin_workflows_shared_fields`, custom fields reusable across processes), `Bloques reutilizables` (`#admin_workflows_building_blocks`) and `Integraciones` (`#admin_workflows_integrations`, connector operations with a `Filtrar` control).
 
 ## Creation paths
 

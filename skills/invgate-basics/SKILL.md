@@ -80,7 +80,7 @@ Pick the smallest layer that solves the need. Each layer depends on the previous
 | Campos personalizados | What extra data is captured | Config > Solicitudes > Personalizaciones |
 | Plantilla de descripción | How the request form looks and what is mandatory at creation | Config > Solicitudes > Personalizaciones |
 | Automatizaciones | What happens on an event (create, reply, state change, field change) | Config > Solicitudes > Automatizaciones |
-| Procesos | What multi-step path the request follows (forms, approvals, tasks, waits) | Config > Solicitudes > Procesos |
+| Procesos | What multi-step path the request follows (forms, approvals, tasks, waits) | Config > Procesos |
 | SLA / OLA | How response and resolution time are measured | Config > Solicitudes > SLA |
 | Vistas / Tableros / Reportes | How work and performance are read | Solicitudes / Config > Reportes |
 
